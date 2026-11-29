@@ -495,6 +495,27 @@ h1, h2, h3 { line-height: 1.04; letter-spacing: -.035em; }
 .contractor-updated { margin: 1.1rem 0 1rem; color: var(--muted); font-size: .78rem; }
 .contractor-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .contractor-list article { display: flex; flex-direction: column; gap: 1.15rem; padding: 1.3rem; border: 1px solid var(--line); border-radius: 18px; background: white; }
+.contractor-list article.selected {
+  color: white;
+  border: 2px solid var(--forest-800);
+  background: linear-gradient(155deg, var(--forest-950) 0%, var(--forest-800) 100%);
+  box-shadow: 0 14px 36px rgba(7, 25, 20, .16);
+}
+.contractor-list article.selected .contractor-name h3 { color: white; }
+.contractor-list article.selected dt { color: #b7cbc1; }
+.contractor-list article.selected dd { color: #eef5f1; }
+.contractor-pill {
+  display: inline-block;
+  align-self: flex-start;
+  padding: .24rem .62rem;
+  border-radius: 999px;
+  color: var(--forest-950);
+  background: var(--gold-soft);
+  font-size: .64rem;
+  font-weight: 850;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
 .contractor-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem; }
 .contractor-name h3 { margin: 0; color: var(--forest-800); font-family: var(--serif); font-size: 1.35rem; }
 .contractor-name span { color: var(--muted); font-size: .78rem; }
