@@ -1,36 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" role="img" aria-labelledby="t3 d3">
-  <title id="t3">Ilustrasi Penghematan Pondasi dari Hasil Uji Sondir</title>
-  <desc id="d3">Perbandingan kedalaman pondasi: hasil sondir menemukan tanah keras di 1,25 meter sehingga cukup menggunakan pondasi footplate tanpa Strauss pile yang dalam dan mahal.</desc>
-  <rect width="560" height="220" rx="16" fill="#092119"/>
-  <rect x="1" y="1" width="558" height="218" rx="15" fill="none" stroke="#d1b26c" stroke-opacity="0.35"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Hasil Uji Sondir dan Keputusan Pondasi Gate Virgimontela</title>
+  <desc id="d3">Perbandingan 3 opsi pondasi setelah uji sondir menemukan tanah keras di kedalaman 1,25 meter: saran 2 kontraktor berupa bore pile dalam tidak diperlukan; hasil sondir menyatakan footplate 60x60 cm cukup; demi keamanan dipilih footplate 80x80 cm.</desc>
+  <rect width="600" height="230" rx="16" fill="#092119"/>
+  <rect x="1" y="1" width="598" height="228" rx="15" fill="none" stroke="#d1b26c" stroke-opacity="0.38"/>
 
-  <!-- Left panel: Without Sondir (Strauss Pile) -->
-  <text x="24" y="28" fill="#a8b8b0" font-family="ui-sans-serif, sans-serif" font-size="10" font-weight="800" letter-spacing="1">ASUMSI AWAL (MAHAL)</text>
-  <text x="24" y="45" fill="#ffffff" font-family="Georgia, serif" font-size="14">Pondasi Strauss Pile Dalam</text>
-  <rect x="24" y="64" width="230" height="12" fill="#2b5244"/>
-  <rect x="24" y="76" width="230" height="36" fill="#1a332a"/>
-  <rect x="24" y="112" width="230" height="86" fill="#2e2a22"/>
-  <!-- Deep piles -->
-  <rect x="76" y="64" width="22" height="122" rx="3" fill="#8d7e6a" stroke="#c2b49f"/>
-  <rect x="172" y="64" width="22" height="122" rx="3" fill="#8d7e6a" stroke="#c2b49f"/>
-  <text x="139" y="180" text-anchor="middle" fill="#d9cfc0" font-family="ui-sans-serif, sans-serif" font-size="10" font-weight="700">Bore pile dalam · biaya jauh lebih tinggi</text>
+  <!-- Column 1: Saran 2 Kontraktor (Bore Pile) -->
+  <text x="20" y="26" fill="#9fb2a9" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8">SARAN 2 KONTRAKTOR</text>
+  <text x="20" y="43" fill="#ffffff" font-family="Georgia, serif" font-size="13.5">Bore Pile Dalam</text>
+  <rect x="20" y="58" width="168" height="10" fill="#2b5244"/>
+  <rect x="20" y="68" width="168" height="36" fill="#1a332a"/>
+  <rect x="20" y="104" width="168" height="84" fill="#2e2a22"/>
+  <rect x="58" y="58" width="18" height="118" rx="3" fill="#8b7d6b" stroke="#bfb29f"/>
+  <rect x="132" y="58" width="18" height="118" rx="3" fill="#8b7d6b" stroke="#bfb29f"/>
+  <text x="104" y="206" text-anchor="middle" fill="#b7c6be" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="700">Terhindar setelah uji tanah</text>
 
-  <!-- Divider -->
-  <line x1="280" y1="20" x2="280" y2="200" stroke="#ffffff" stroke-opacity="0.16" stroke-dasharray="4 4"/>
+  <!-- Divider 1 -->
+  <line x1="202" y1="18" x2="202" y2="212" stroke="#ffffff" stroke-opacity="0.14" stroke-dasharray="4 4"/>
 
-  <!-- Right panel: After Sondir (Footplate) -->
-  <text x="304" y="28" fill="#eadcb9" font-family="ui-sans-serif, sans-serif" font-size="10" font-weight="800" letter-spacing="1">HASIL SONDIR · 11–12 NOV (HEMAT)</text>
-  <text x="304" y="45" fill="#ffffff" font-family="Georgia, serif" font-size="14">Tanah Keras di 1,25 m → Footplate</text>
-  <rect x="304" y="64" width="232" height="12" fill="#2b5244"/>
-  <rect x="304" y="76" width="232" height="36" fill="#1a332a"/>
-  <rect x="304" y="112" width="232" height="86" fill="#3a3324"/>
-  <line x1="304" y1="112" x2="536" y2="112" stroke="#eadcb9" stroke-width="1.5" stroke-dasharray="5 3"/>
-  <text x="530" y="106" text-anchor="end" fill="#eadcb9" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="800">TANAH KERAS ~1,25 m</text>
-  <!-- Footplates -->
-  <rect x="356" y="64" width="24" height="44" fill="#d1b26c"/>
-  <rect x="336" y="108" width="64" height="16" rx="3" fill="#eadcb9"/>
-  <rect x="454" y="64" width="24" height="44" fill="#d1b26c"/>
-  <rect x="434" y="108" width="64" height="16" rx="3" fill="#eadcb9"/>
-  <text x="420" y="154" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, sans-serif" font-size="10.5" font-weight="800">12 Titik Pondasi Tapak (Footplate)</text>
-  <text x="420" y="172" text-anchor="middle" fill="#eadcb9" font-family="ui-sans-serif, sans-serif" font-size="10">Masuk RAB Sipil II.2: Rp47,52 juta</text>
+  <!-- Column 2: Desain Awal / Hasil Sondir (60x60) -->
+  <text x="216" y="26" fill="#9cd3bf" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8">HASIL SONDIR · 1,25 M</text>
+  <text x="216" y="43" fill="#ffffff" font-family="Georgia, serif" font-size="13.5">Footplate 60×60 cm</text>
+  <rect x="216" y="58" width="168" height="10" fill="#2b5244"/>
+  <rect x="216" y="68" width="168" height="36" fill="#1a332a"/>
+  <rect x="216" y="104" width="168" height="84" fill="#373124"/>
+  <line x1="216" y1="104" x2="384" y2="104" stroke="#9cd3bf" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <rect x="256" y="58" width="18" height="44" fill="#7ab8a3"/>
+  <rect x="242" y="100" width="46" height="12" rx="2.5" fill="#9cd3bf"/>
+  <rect x="326" y="58" width="18" height="44" fill="#7ab8a3"/>
+  <rect x="312" y="100" width="46" height="12" rx="2.5" fill="#9cd3bf"/>
+  <text x="300" y="142" text-anchor="middle" fill="#cde8de" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="700">Tanah keras ~1,25 m</text>
+  <text x="300" y="206" text-anchor="middle" fill="#9cd3bf" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="700">Secara teknis sudah cukup</text>
+
+  <!-- Divider 2 -->
+  <line x1="398" y1="18" x2="398" y2="212" stroke="#ffffff" stroke-opacity="0.14" stroke-dasharray="4 4"/>
+
+  <!-- Column 3: Dipilih (80x80 Lebih Aman) -->
+  <text x="412" y="26" fill="#f1dc9c" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8">KEPUTUSAN · LEBIH AMAN</text>
+  <text x="412" y="43" fill="#ffffff" font-family="Georgia, serif" font-size="13.5">Footplate 80×80 cm</text>
+  <rect x="412" y="58" width="168" height="10" fill="#2b5244"/>
+  <rect x="412" y="68" width="168" height="36" fill="#1a332a"/>
+  <rect x="412" y="104" width="168" height="84" fill="#3c3424"/>
+  <line x1="412" y1="104" x2="580" y2="104" stroke="#eadcb9" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="448" y="58" width="22" height="44" fill="#d1b26c"/>
+  <rect x="428" y="99" width="62" height="15" rx="3" fill="#f1dc9c"/>
+  <rect x="522" y="58" width="22" height="44" fill="#d1b26c"/>
+  <rect x="502" y="99" width="62" height="15" rx="3" fill="#f1dc9c"/>
+  <text x="496" y="142" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="800">Diperbesar demi safety</text>
+  <text x="496" y="158" text-anchor="middle" fill="#eadcb9" font-family="ui-sans-serif, sans-serif" font-size="9">Tetap tanpa bore pile</text>
+  <text x="496" y="206" text-anchor="middle" fill="#f1dc9c" font-family="ui-sans-serif, sans-serif" font-size="9.5" font-weight="800">Dipakai di proyek gate</text>
 </svg>

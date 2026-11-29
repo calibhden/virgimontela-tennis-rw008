@@ -729,8 +729,8 @@ h1, h2, h3 { line-height: 1.04; letter-spacing: -.035em; }
 }
 .budget-steps {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: .75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
 }
 .budget-step {
   position: relative;
