@@ -7,7 +7,7 @@
 
   var SUPABASE_URL = "https://uakhvqjqyplkuxfleggk.supabase.co";
   var SUPABASE_KEY = "sb_publishable_5nSODU833YAt89vnbNaUGA_MtqGYGAR";
-  var TARGET_ESTIMATE = 1000000000;
+  var TOTAL_UNITS = 395;
   var BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
   var allDonationRows = [];
 
@@ -215,38 +215,73 @@
     if (sampleNote) sampleNote.hidden = !isAllSample(expenses.rows);
   }
 
+  function countParticipatingUnits(rows) {
+    var seen = Object.create(null);
+    var count = 0;
+    rows.forEach(function (row) {
+      var name = String(row.donatur || "").trim().toLowerCase();
+      if (!name || name === "anonim" || name === "noname") {
+        count += 1;
+      } else if (!seen[name]) {
+        seen[name] = true;
+        count += 1;
+      }
+    });
+    return count;
+  }
+
   function renderProgressMeters(donations, donationFailed) {
-    var total = donationFailed ? 0 : totalOf(donations);
-    var clamped = Math.min(total, TARGET_ESTIMATE);
-    var pct = Math.round((total / TARGET_ESTIMATE) * 100);
-    var remaining = Math.max(0, TARGET_ESTIMATE - total);
+    var units = donationFailed ? 0 : countParticipatingUnits(donations);
+    var clamped = Math.min(units, TOTAL_UNITS);
+    var pct = Math.round((units / TOTAL_UNITS) * 100);
+    var remainingUnits = Math.max(0, TOTAL_UNITS - units);
+    var remainingPct = Math.max(0, 100 - pct);
 
     var mainBar = document.getElementById("fundraising-progress-bar");
     var mainPct = document.getElementById("fundraising-progress-pct");
+    var mainUnits = document.getElementById("fundraising-progress-units");
     var mainRemaining = document.getElementById("fundraising-progress-remaining");
     if (mainBar) {
-      mainBar.max = TARGET_ESTIMATE;
+      mainBar.max = TOTAL_UNITS;
       mainBar.value = clamped;
     }
     if (mainPct) {
-      mainPct.textContent = donationFailed ? "—" : pct + "% dari estimasi total ~Rp1 M";
+      mainPct.textContent = donationFailed ? "—" : pct + "% warga berpartisipasi";
+    }
+    if (mainUnits) {
+      mainUnits.textContent = donationFailed
+        ? "Data belum tersedia"
+        : units + " dari " + TOTAL_UNITS + "+";
     }
     if (mainRemaining) {
       mainRemaining.textContent = donationFailed
         ? "Data belum tersedia"
-        : (remaining > 0
-            ? "Selisih ke perkiraan ~Rp1 M: " + formatRupiah(remaining)
-            : "Perkiraan total Rp1 M telah tercapai");
+        : (remainingUnits > 0
+            ? "Masih " + remainingUnits + "+ unit (" + remainingPct + "%) belum berpartisipasi"
+            : "Seluruh unit tercatat telah berpartisipasi");
     }
 
     var homeBar = document.getElementById("home-progress-bar");
     var homePct = document.getElementById("home-progress-pct");
+    var homeUnits = document.getElementById("home-progress-units");
     if (homeBar) {
-      homeBar.max = TARGET_ESTIMATE;
+      homeBar.max = TOTAL_UNITS;
       homeBar.value = clamped;
     }
     if (homePct) {
-      homePct.textContent = donationFailed ? "—" : pct + "% dari ~Rp1 M";
+      homePct.textContent = donationFailed ? "—" : pct + "% warga";
+    }
+    if (homeUnits) {
+      homeUnits.textContent = donationFailed
+        ? "Data belum tersedia"
+        : "Baru " + units + " dari " + TOTAL_UNITS + "+ rumah & kavling · " + remainingUnits + "+ unit belum berpartisipasi";
+    }
+
+    var quickVal = document.getElementById("quick-fact-participation");
+    var quickSub = document.getElementById("quick-fact-participation-sub");
+    if (quickVal && !donationFailed) quickVal.textContent = pct + "% warga";
+    if (quickSub && !donationFailed) {
+      quickSub.textContent = "Baru " + units + " dari " + TOTAL_UNITS + "+ rumah & kavling yang berpartisipasi";
     }
   }
 
