@@ -163,7 +163,10 @@
     allDonationRows = rows;
     var searchInput = document.getElementById("donations-search");
     renderDonationRows(rows, searchInput ? searchInput.value : "");
-    totalCell.textContent = formatRupiah(totalOf(rows));
+    var totalFormatted = formatRupiah(totalOf(rows));
+    totalCell.textContent = totalFormatted;
+    var metaEl = document.getElementById("donations-summary-meta");
+    if (metaEl) metaEl.textContent = rows.length + " catatan · Total " + totalFormatted;
     if (sampleNote) sampleNote.hidden = !isAllSample(rows);
   }
 
@@ -211,7 +214,10 @@
       }).join("");
     }
 
-    totalCell.textContent = formatRupiah(totalOf(expenses.rows));
+    var totalFormatted = formatRupiah(totalOf(expenses.rows));
+    totalCell.textContent = totalFormatted;
+    var metaEl = document.getElementById("expenses-summary-meta");
+    if (metaEl) metaEl.textContent = expenses.rows.length + " transaksi · Total " + totalFormatted;
     if (sampleNote) sampleNote.hidden = !isAllSample(expenses.rows);
   }
 
@@ -331,8 +337,25 @@
     });
   }
 
+  function openAccordionForHash() {
+    var hash = window.location.hash ? window.location.hash.slice(1) : "";
+    if (!hash) return;
+    var target = document.getElementById(hash);
+    if (!target) return;
+    var node = target;
+    while (node && node !== document.body) {
+      if (node.tagName === "DETAILS") node.open = true;
+      node = node.parentElement;
+    }
+    setTimeout(function () {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 40);
+  }
+
   async function loadFinancialData() {
     wireSearch();
+    openAccordionForHash();
+    window.addEventListener("hashchange", openAccordionForHash);
 
     var donationState = { rows: [], failed: false };
     var expenseState = { data: { available: false, rows: [] }, failed: false };
