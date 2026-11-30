@@ -1917,3 +1917,102 @@ h1, h2, h3 { line-height: 1.04; letter-spacing: -.035em; }
   .need-grid { grid-template-columns: 1fr; }
   .acc-head { flex-direction: column; align-items: flex-start; gap: .35rem; }
 }
+
+/* --- Compact /gate concept page with exclusive accordions --- */
+.gate-hero.compact-hero {
+  min-height: min(640px, 84vh);
+  padding: 7.5rem max(1rem, calc((100vw - 1180px) / 2)) 3.8rem;
+}
+.gate-hero.compact-hero h1 {
+  font-size: clamp(2.7rem, 6.2vw, 5rem);
+  margin-bottom: .9rem;
+}
+.gate-hero.compact-hero .hero-lead {
+  margin-bottom: 1.35rem;
+  font-size: clamp(.98rem, 1.6vw, 1.12rem);
+}
+.identity-band.compact-band {
+  margin-top: clamp(1.4rem, 3vw, 2.4rem);
+  padding: clamp(1.6rem, 3.6vw, 2.6rem);
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+}
+.identity-band.compact-band h2 {
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+}
+.gate-quick-wrap {
+  padding: 1.4rem max(1rem, calc((100vw - 1180px) / 2)) 0;
+}
+.gate-quick-wrap .quick-facts { margin-top: 0; }
+.funding-section.compact-funding {
+  padding: clamp(2.8rem, 5.5vw, 4.2rem) max(1rem, calc((100vw - 1180px) / 2));
+}
+.funding-section.compact-funding .section-heading {
+  margin-bottom: 1.4rem;
+}
+.funding-section.compact-funding h2,
+.design-section.compact-design h2 {
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+}
+.design-section.compact-design {
+  padding: clamp(2.8rem, 5.5vw, 4.2rem) max(1rem, calc((100vw - 1180px) / 2));
+}
+.design-section.compact-design .section-heading {
+  margin-bottom: 1.35rem;
+}
+.fund-accordion-body .visual-grid { margin-top: 0; }
+.fund-accordion-body .improvement-list { margin: 1.1rem 0 .9rem; }
+.fund-accordion-body .signage-options {
+  padding: 1rem;
+  border-radius: 18px;
+  background: var(--forest-950);
+}
+.compact-scope-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.compact-scope-grid article {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+}
+.compact-scope-grid h3 {
+  margin: 0 0 .65rem;
+  color: var(--forest-800);
+  font-size: .82rem;
+  font-weight: 850;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.compact-scope-grid ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--ink);
+  font-size: .86rem;
+}
+.compact-scope-grid li { margin-bottom: .38rem; }
+.compact-research {
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.15rem;
+  border-left: 4px solid var(--gold);
+  border-radius: 12px;
+  background: #efece2;
+}
+.compact-research p {
+  margin: 0 0 .65rem;
+  color: var(--ink);
+  font-size: .86rem;
+}
+.compact-research .source-links { grid-column: auto; }
+.feedback-section.compact-feedback {
+  padding: clamp(3rem, 6vw, 4.8rem) max(1rem, calc((100vw - 880px) / 2));
+}
+.feedback-section.compact-feedback h2 {
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+}
+
+@media (max-width: 760px) {
+  .compact-scope-grid { grid-template-columns: 1fr; }
+}
