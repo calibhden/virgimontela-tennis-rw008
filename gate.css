@@ -516,6 +516,99 @@ h1, h2, h3 { line-height: 1.04; letter-spacing: -.035em; }
   letter-spacing: .08em;
   text-transform: uppercase;
 }
+.doc-download-link {
+  margin-top: auto;
+  padding: .58rem .88rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  border: 1px solid #c3d1ca;
+  border-radius: 12px;
+  color: var(--forest-800);
+  background: #f3f7f4;
+  text-decoration: none;
+  font-size: .78rem;
+  font-weight: 800;
+  transition: background .15s ease, border-color .15s ease, transform .15s ease;
+}
+.doc-download-link:hover,
+.doc-download-link:focus-visible {
+  background: #e3eee8;
+  border-color: var(--forest-700);
+  transform: translateY(-1px);
+}
+.contractor-list article.selected .doc-download-link {
+  color: var(--forest-950);
+  border-color: var(--gold-soft);
+  background: var(--gold-soft);
+}
+.contractor-list article.selected .doc-download-link:hover,
+.contractor-list article.selected .doc-download-link:focus-visible {
+  background: white;
+  border-color: white;
+}
+.rab-terms .doc-download-inline {
+  margin-left: auto;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  color: var(--forest-950);
+  background: var(--gold-soft);
+  text-decoration: none;
+  font-size: .72rem;
+  font-weight: 850;
+}
+.rab-terms .doc-download-inline:hover,
+.rab-terms .doc-download-inline:focus-visible { background: white; }
+
+.zkteco-rationale {
+  margin-top: 1.6rem;
+  padding: clamp(1.3rem, 3vw, 2rem);
+  border-radius: 20px;
+  color: white;
+  background: var(--forest-950);
+}
+.zkteco-rationale h3 {
+  margin: .35rem 0 .45rem;
+  color: white;
+  font: 500 clamp(1.45rem, 3vw, 2.15rem)/1.08 Georgia, serif;
+}
+.zkteco-rationale > p {
+  margin: 0 0 1.25rem;
+  max-width: 720px;
+  color: #b9cac2;
+  font-size: .9rem;
+}
+.zkteco-reasons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+.zkteco-reasons article {
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .055);
+}
+.zkteco-reasons span {
+  display: inline-block;
+  margin-bottom: .35rem;
+  color: var(--gold-soft);
+  font: 850 .68rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .08em;
+}
+.zkteco-reasons strong {
+  display: block;
+  margin-bottom: .32rem;
+  color: white;
+  font-size: .9rem;
+}
+.zkteco-reasons p {
+  margin: 0;
+  color: #bfd0c7;
+  font-size: .82rem;
+  line-height: 1.48;
+}
 .contractor-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem; }
 .contractor-name h3 { margin: 0; color: var(--forest-800); font-family: var(--serif); font-size: 1.35rem; }
 .contractor-name span { color: var(--muted); font-size: .78rem; }
@@ -1424,7 +1517,8 @@ h1, h2, h3 { line-height: 1.04; letter-spacing: -.035em; }
   .story-compare,
   .story-media-pair,
   .sondir-metrics,
-  .target-strip { grid-template-columns: 1fr; }
+  .target-strip,
+  .zkteco-reasons { grid-template-columns: 1fr; }
   .rab-details .fundraising-table-wrap { overflow-x: auto; border: 1px solid var(--line); background: white; }
   .rab-subtable { display: table; min-width: 500px; }
   .rab-subtable thead { display: table-header-group; }
