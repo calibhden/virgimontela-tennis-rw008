@@ -10,6 +10,7 @@
   var TOTAL_UNITS = 395;
   var BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
   var allDonationRows = [];
+  var activeAccountFilter = "all";
 
   function formatRupiah(nilai) {
     return "Rp" + new Intl.NumberFormat("id-ID").format(Number(nilai) || 0);
@@ -114,26 +115,29 @@
     if (!tbody) return;
 
     var term = String(query || "").trim().toLowerCase();
-    var visible = term
-      ? rows.filter(function (row) {
-          var haystack = [
-            formatTanggal(row.tanggal),
-            row.donatur || "",
-            row.rekening_penampungan || ""
-          ].join(" ").toLowerCase();
-          return haystack.indexOf(term) !== -1;
-        })
-      : rows;
+    var visible = rows.filter(function (row) {
+      var acc = String(row.rekening_penampungan || "").trim();
+      if (activeAccountFilter !== "all" && acc.indexOf(activeAccountFilter) === -1) {
+        return false;
+      }
+      if (!term) return true;
+      var haystack = [
+        formatTanggal(row.tanggal),
+        row.donatur || "",
+        acc
+      ].join(" ").toLowerCase();
+      return haystack.indexOf(term) !== -1;
+    });
 
     if (countEl) {
-      countEl.textContent = term
+      countEl.textContent = (term || activeAccountFilter !== "all")
         ? "Menampilkan " + visible.length + " dari " + rows.length + " catatan donasi"
         : rows.length + " catatan donasi tercatat";
     }
 
     if (visible.length === 0) {
-      tbody.innerHTML = term
-        ? '<tr><td class="fundraising-empty" colspan="4">Tidak ada catatan yang cocok dengan "' + escapeHtml(term) + '".</td></tr>'
+      tbody.innerHTML = (term || activeAccountFilter !== "all")
+        ? '<tr><td class="fundraising-empty" colspan="4">Tidak ada catatan yang cocok dengan filter saat ini.</td></tr>'
         : '<tr><td class="fundraising-empty" colspan="4">Belum ada data sumbangan yang dipublikasikan.</td></tr>';
       return;
     }
@@ -148,7 +152,65 @@
     }).join("");
   }
 
+  function renderDonationAccountSummary(rows, failed) {
+    var tbody = document.getElementById("donation-account-rows");
+    var totalCell = document.getElementById("donation-account-total");
+    var ctaCount = document.getElementById("donation-cta-count");
+    if (ctaCount && !failed) {
+      ctaCount.textContent = "(" + rows.length + " catatan)";
+    }
+    if (!tbody || !totalCell) return;
+
+    if (failed) {
+      tbody.innerHTML = '<tr><td class="fundraising-empty" colspan="3">Ringkasan donasi tidak dapat dimuat saat ini.</td></tr>';
+      totalCell.textContent = "—";
+      return;
+    }
+
+    var map = Object.create(null);
+    rows.forEach(function (row) {
+      var key = String(row.rekening_penampungan || "Lainnya").trim() || "Lainnya";
+      if (!map[key]) map[key] = { name: key, count: 0, sum: 0 };
+      map[key].count += 1;
+      map[key].sum += Number(row.jumlah) || 0;
+    });
+
+    var groups = Object.keys(map).map(function (k) { return map[k]; });
+    groups.sort(function (a, b) { return b.sum - a.sum; });
+
+    if (groups.length === 0) {
+      tbody.innerHTML = '<tr><td class="fundraising-empty" colspan="3">Belum ada data sumbangan yang dipublikasikan.</td></tr>';
+    } else {
+      tbody.innerHTML = groups.map(function (g) {
+        return (
+          "<tr><td>" + escapeHtml(g.name) + "</td>" +
+          "<td>" + g.count + " transaksi</td>" +
+          '<td class="amount">' + escapeHtml(formatRupiah(g.sum)) + "</td></tr>"
+        );
+      }).join("");
+    }
+    totalCell.textContent = formatRupiah(totalOf(rows));
+  }
+
   function renderDonationTable(rows, failed) {
+    var metaEl = document.getElementById("donations-summary-meta");
+    if (metaEl) {
+      metaEl.textContent = failed
+        ? "Data belum tersedia"
+        : rows.length + " catatan (" + countParticipatingUnits(rows) + " unit) · Total " + formatRupiah(totalOf(rows));
+    }
+
+    var pageCountEl = document.getElementById("donasi-page-tx-count");
+    if (pageCountEl && !failed) {
+      pageCountEl.textContent = rows.length + " transaksi";
+    }
+    var pageUnitsEl = document.getElementById("donasi-page-unit-count");
+    if (pageUnitsEl && !failed) {
+      pageUnitsEl.textContent = countParticipatingUnits(rows) + " dari " + TOTAL_UNITS + "+";
+    }
+
+    renderDonationAccountSummary(rows, failed);
+
     var tbody = document.getElementById("fundraising-rows");
     var totalCell = document.getElementById("fundraising-total");
     var sampleNote = document.getElementById("fundraising-sample-note");
@@ -163,10 +225,7 @@
     allDonationRows = rows;
     var searchInput = document.getElementById("donations-search");
     renderDonationRows(rows, searchInput ? searchInput.value : "");
-    var totalFormatted = formatRupiah(totalOf(rows));
-    totalCell.textContent = totalFormatted;
-    var metaEl = document.getElementById("donations-summary-meta");
-    if (metaEl) metaEl.textContent = rows.length + " catatan · Total " + totalFormatted;
+    totalCell.textContent = formatRupiah(totalOf(rows));
     if (sampleNote) sampleNote.hidden = !isAllSample(rows);
   }
 
@@ -331,9 +390,36 @@
 
   function wireSearch() {
     var searchInput = document.getElementById("donations-search");
-    if (!searchInput) return;
-    searchInput.addEventListener("input", function () {
-      renderDonationRows(allDonationRows, searchInput.value);
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        renderDonationRows(allDonationRows, searchInput.value);
+      });
+    }
+
+    var pills = document.querySelectorAll(".filter-pill[data-account]");
+    if (pills.length) {
+      pills.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeAccountFilter = btn.dataset.account || "all";
+          pills.forEach(function (other) {
+            other.classList.toggle("active", other === btn);
+          });
+          renderDonationRows(allDonationRows, searchInput ? searchInput.value : "");
+        });
+      });
+    }
+  }
+
+  function wireExclusiveAccordions() {
+    var accordions = Array.prototype.slice.call(document.querySelectorAll("details.fund-accordion"));
+    if (accordions.length < 2) return;
+    accordions.forEach(function (item) {
+      item.addEventListener("toggle", function () {
+        if (!item.open) return;
+        accordions.forEach(function (other) {
+          if (other !== item && other.open) other.open = false;
+        });
+      });
     });
   }
 
@@ -354,6 +440,7 @@
 
   async function loadFinancialData() {
     wireSearch();
+    wireExclusiveAccordions();
     openAccordionForHash();
     window.addEventListener("hashchange", openAccordionForHash);
 

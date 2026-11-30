@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#071914">
   <meta name="description" content="Kebutuhan dana ~Rp1 miliar, rincian RAB, jalan cerita, dan status fundraising Gate Virgimontela RW 008">
   <title>Kebutuhan Dana &amp; Transparansi · Gate Virgimontela</title>
-  <link rel="stylesheet" href="/gate.css?v=20261130-3">
+  <link rel="stylesheet" href="/gate.css?v=20261130-4">
 </head>
 <body id="atas">
   <a class="skip-link" href="#isi">Langsung ke isi</a>
@@ -76,7 +76,7 @@
         </div>
 
         <div class="accordion-stack">
-          <details class="fund-accordion" id="rab">
+          <details class="fund-accordion" id="rab" name="gate-fundraising-accordion">
             <summary>
               <span class="acc-head">
                 <span class="acc-tag">Rincian</span>
@@ -400,7 +400,7 @@
 
         <div class="accordion-stack">
           <!-- Dropdown: Jalan Cerita -->
-          <details class="fund-accordion" id="perjalanan">
+          <details class="fund-accordion" id="perjalanan" name="gate-fundraising-accordion">
             <summary>
               <span class="acc-head">
                 <span class="acc-tag">Cerita</span>
@@ -547,7 +547,7 @@
           </details>
 
           <!-- Dropdown: Detailed RAB setiap kontender -->
-          <details class="fund-accordion" id="kontender">
+          <details class="fund-accordion" id="kontender" name="gate-fundraising-accordion">
             <summary>
               <span class="acc-head">
                 <span class="acc-tag">Tender &amp; PDF</span>
@@ -752,12 +752,12 @@
         </div>
 
         <div class="accordion-stack">
-          <details class="fund-accordion" id="tally">
+          <details class="fund-accordion" id="tally" name="gate-fundraising-accordion">
             <summary>
               <span class="acc-head">
                 <span class="acc-tag">Donasi</span>
                 <span>
-                  <span class="acc-title">Detail penyumbang &amp; penerimaan donasi</span>
+                  <span class="acc-title">Ringkasan penerimaan donasi</span>
                   <span class="acc-sub" id="donations-summary-meta">Memuat catatan donasi…</span>
                 </span>
               </span>
@@ -765,36 +765,34 @@
             </summary>
 
             <div class="fund-accordion-body">
-              <p id="fundraising-sample-note" class="sample-note" hidden>Data di bawah ini adalah <strong>contoh format tampilan</strong>.</p>
-              <div class="table-toolbar">
-                <span class="table-count" id="donations-count">Memuat jumlah catatan…</span>
-                <input class="table-search" id="donations-search" type="search" placeholder="Cari nama, blok, atau rekening…" aria-label="Cari catatan donasi berdasarkan nama, blok, atau rekening">
-              </div>
               <div class="fundraising-table-wrap">
-                <table class="fundraising-table donations-table">
+                <table class="fundraising-table rab-subtable">
                   <thead>
                     <tr>
-                      <th scope="col">Tanggal</th>
-                      <th scope="col">Nama penyetor / Blok</th>
                       <th scope="col">Rekening penampungan</th>
-                      <th scope="col" class="amount">Jumlah</th>
+                      <th scope="col">Jumlah catatan</th>
+                      <th scope="col" class="amount">Subtotal</th>
                     </tr>
                   </thead>
-                  <tbody id="fundraising-rows">
-                    <tr><td class="fundraising-empty" colspan="4">Memuat data…</td></tr>
+                  <tbody id="donation-account-rows">
+                    <tr><td class="fundraising-empty" colspan="3">Memuat ringkasan…</td></tr>
                   </tbody>
                   <tfoot>
                     <tr>
-                      <th scope="row" colspan="3">Total terkumpul (keseluruhan)</th>
-                      <td class="amount" id="fundraising-total">…</td>
+                      <th scope="row" colspan="2">Total donasi tercatat</th>
+                      <td class="amount" id="donation-account-total">…</td>
                     </tr>
                   </tfoot>
                 </table>
               </div>
+              <div class="donation-summary-footer">
+                <p>Rincian per nama penyetor &amp; blok ditampilkan di halaman terpisah agar halaman ini tetap ringkas.</p>
+                <a class="donation-summary-cta" href="/gate-donasi">Lihat detail donasi per nama <span id="donation-cta-count"></span> <span aria-hidden="true">→</span></a>
+              </div>
             </div>
           </details>
 
-          <details class="fund-accordion" id="pengeluaran">
+          <details class="fund-accordion" id="pengeluaran" name="gate-fundraising-accordion">
             <summary>
               <span class="acc-head">
                 <span class="acc-tag">Keluar</span>
@@ -858,6 +856,6 @@
   </dialog>
 
   <script src="/gate.js?v=20261126-3" defer></script>
-  <script src="/gate-fundraising.js?v=20261130-3" defer></script>
+  <script src="/gate-fundraising.js?v=20261130-4" defer></script>
 </body>
 </html>

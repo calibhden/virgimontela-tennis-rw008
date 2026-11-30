@@ -1857,6 +1857,62 @@ h1, h2, h3 { line-height: 1.04; letter-spacing: -.035em; }
   margin: 0 0 1.5rem;
 }
 
+.donation-summary-footer {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem 1rem;
+}
+.donation-summary-footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .82rem;
+}
+.donation-summary-cta {
+  padding: .68rem 1.15rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  color: white;
+  background: var(--forest-800);
+  text-decoration: none;
+  font-size: .82rem;
+  font-weight: 800;
+  transition: background .15s ease, transform .15s ease;
+}
+.donation-summary-cta:hover,
+.donation-summary-cta:focus-visible {
+  background: var(--forest-950);
+  transform: translateY(-1px);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-bottom: .9rem;
+}
+.filter-pill {
+  padding: .42rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--forest-800);
+  background: white;
+  cursor: pointer;
+  font-size: .76rem;
+  font-weight: 800;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.filter-pill:hover { background: #eef4f0; }
+.filter-pill.active {
+  color: white;
+  border-color: var(--forest-800);
+  background: var(--forest-800);
+}
+
 @media (max-width: 820px) {
   .need-grid { grid-template-columns: 1fr; }
   .acc-head { flex-direction: column; align-items: flex-start; gap: .35rem; }
