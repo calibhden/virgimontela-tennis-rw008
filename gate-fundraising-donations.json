@@ -666,6 +666,20 @@
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 2500000,
       "is_sample": false
+    },
+    {
+      "tanggal": "2026-11-30",
+      "donatur": "Marlon Ives Tanuih",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-01",
+      "donatur": "Wida Septia Anggra",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
+      "is_sample": false
     }
   ]
 }
