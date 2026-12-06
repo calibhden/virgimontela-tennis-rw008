@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -107,6 +107,13 @@
       "is_sample": false
     },
     {
+      "tanggal": "2026-10-25",
+      "donatur": "Cindy Tjahjadi / Cindy Fransisca E3/5",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
       "tanggal": "2026-10-26",
       "donatur": "C3/6",
       "rekening_penampungan": "Rek RT 02",
@@ -205,6 +212,13 @@
       "is_sample": false
     },
     {
+      "tanggal": "2026-10-26",
+      "donatur": "Deddy Muljadi C3/12",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
+      "is_sample": false
+    },
+    {
       "tanggal": "2026-10-28",
       "donatur": "A2/2",
       "rekening_penampungan": "Rek RT 02",
@@ -216,6 +230,13 @@
       "donatur": "Arnie M",
       "rekening_penampungan": "RT 01 (VP)",
       "jumlah": 250000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-10-28",
+      "donatur": "Suhana Widjaja / Aliong B6/22",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
       "is_sample": false
     },
     {
@@ -235,7 +256,7 @@
     {
       "tanggal": "2026-10-31",
       "donatur": "B4/1 Pak Hendra",
-      "rekening_penampungan": "Rek RT 02",
+      "rekening_penampungan": "RT 01 (VP)",
       "jumlah": 6500000,
       "is_sample": false
     },
@@ -258,6 +279,13 @@
       "donatur": "Siti Nurhaliza",
       "rekening_penampungan": "RT 01 (VP)",
       "jumlah": 500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-10-31",
+      "donatur": "Rolina Sitompul / Ferdinand Pakpahan B1/17",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
       "is_sample": false
     },
     {
@@ -458,7 +486,7 @@
     },
     {
       "tanggal": "2026-11-05",
-      "donatur": "Pak Edy B8/6",
+      "donatur": "Pak Edy / Sufiana B8/6",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 5000000,
       "is_sample": false
@@ -496,6 +524,20 @@
       "donatur": "Freddy Setiawan",
       "rekening_penampungan": "RT 01 (VP)",
       "jumlah": 15000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-11-12",
+      "donatur": "Robert Jacobus Silfanus B9/1",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-11-12",
+      "donatur": "Syeanne Teguh Saputra C5/9",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
       "is_sample": false
     },
     {
@@ -672,13 +714,6 @@
       "donatur": "Marlon Ives Tanuih",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 1500000,
-      "is_sample": false
-    },
-    {
-      "tanggal": "2026-12-01",
-      "donatur": "Wida Septia Anggra",
-      "rekening_penampungan": "Rek RT 02",
-      "jumlah": 500000,
       "is_sample": false
     }
   ]
