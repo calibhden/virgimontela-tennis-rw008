@@ -70,7 +70,7 @@
   }
 
   async function fetchPublishedExpenses() {
-    var res = await fetch("/gate-fundraising-expenses.json?v=20261126-2");
+    var res = await fetch("/gate-fundraising-expenses.json?v=20261208-2");
     if (!res.ok) throw new Error("HTTP " + res.status);
     var data = await res.json();
     return Array.isArray(data) ? data : (data.rows || []);
