@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -714,6 +714,20 @@
       "donatur": "Marlon Ives Tanuih",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 1500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-06",
+      "donatur": "Pak Ivan Tulong B10/6",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-08",
+      "donatur": "Pak Rudy Kowara J2/3",
+      "rekening_penampungan": "RT 01 (VP) · Rekening belum dikonfirmasi",
+      "jumlah": 5000000,
       "is_sample": false
     }
   ]
