@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-12-08",
   "rows": [
     {
       "tanggal": "2026-09-29",
@@ -24,6 +24,15 @@
       "uraian": "Pekerjaan sondir",
       "penerima": null,
       "jumlah": 1500000,
+      "keterangan": null,
+      "bukti_url": null,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-02",
+      "uraian": "DP 1 pembangunan gate",
+      "penerima": "PT Star Skykom Indonesia",
+      "jumlah": 338255645,
       "keterangan": null,
       "bukti_url": null,
       "is_sample": false
