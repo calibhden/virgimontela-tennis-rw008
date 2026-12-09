@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -726,8 +726,43 @@
     {
       "tanggal": "2026-12-08",
       "donatur": "Pak Rudy Kowara J2/3",
-      "rekening_penampungan": "RT 01 (VP) · Rekening belum dikonfirmasi",
+      "rekening_penampungan": "Rek RT 02 · RT 01 (VP)",
       "jumlah": 5000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-08",
+      "donatur": "Pak Wang / Rendy Gucy D2/3",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-08",
+      "donatur": "Roy Rozano B5/2",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Freddy Nursalim K/6",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Ragu Raman E1/23",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Kang Huan Ren C1/5",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
       "is_sample": false
     }
   ]
