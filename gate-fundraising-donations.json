@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -763,6 +763,69 @@
       "donatur": "Kang Huan Ren C1/5",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Andrew Sanusi B1/3",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 4000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Pak Thomas / Yosefa Harijadi B3/1A",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Pak Chris / Christian Christop A1/5",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-09",
+      "donatur": "Darwin Sembiring A3/2",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-10",
+      "donatur": "Ivan Silegar C3/2",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-11",
+      "donatur": "Ricky Hutapea / Ricky Edwin Pandap E1/10A",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 3000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-11",
+      "donatur": "Hartono Santoso C4/3A",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-12",
+      "donatur": "Mirna",
+      "rekening_penampungan": "RT 01 (VP) · Rekening belum dikonfirmasi",
+      "jumlah": 500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-12",
+      "donatur": "Wawan",
+      "rekening_penampungan": "RT 01 (VP) · Rekening belum dikonfirmasi",
+      "jumlah": 10000000,
       "is_sample": false
     }
   ]
