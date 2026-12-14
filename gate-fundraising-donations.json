@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-14",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -826,6 +826,20 @@
       "donatur": "Wawan",
       "rekening_penampungan": "RT 01 (VP) · Rekening belum dikonfirmasi",
       "jumlah": 10000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-14",
+      "donatur": "Pak Ong Tiong Yun A2/2",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 100000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-14",
+      "donatur": "Bambang Sardhono B7/16",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
       "is_sample": false
     }
   ]
