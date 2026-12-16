@@ -838,7 +838,7 @@
     {
       "tanggal": "2026-12-12",
       "donatur": "Wawan",
-      "rekening_penampungan": "RT 01 (VP) · Rekening belum dikonfirmasi",
+      "rekening_penampungan": "Rek RT 01 · RT 01 (VP)",
       "jumlah": 10000000,
       "is_sample": false
     },
