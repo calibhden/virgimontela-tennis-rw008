@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -714,6 +714,20 @@
       "donatur": "Marlon Ives Tanuih",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 1500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-03",
+      "donatur": "Ruriko Wijaya / Andy Setiawan Bukit Golf J13",
+      "rekening_penampungan": "Rek RT 02 · RT 01 (VP)",
+      "jumlah": 5000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-03",
+      "donatur": "Nova Hasan J2/1",
+      "rekening_penampungan": "Rek RT 02 · RT 01 (VP)",
+      "jumlah": 5000000,
       "is_sample": false
     },
     {
