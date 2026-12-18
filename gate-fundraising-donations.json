@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -854,6 +854,27 @@
       "donatur": "Bambang Sardhono B7/16",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-18",
+      "donatur": "Juliana B7/1",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-18",
+      "donatur": "Nico Suryawan Hery B2/9",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-18",
+      "donatur": "Andi Kasim B10/8",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 2500000,
       "is_sample": false
     }
   ]
