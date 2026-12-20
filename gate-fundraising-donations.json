@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-20",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -728,6 +728,20 @@
       "donatur": "Nova Hasan J2/1",
       "rekening_penampungan": "Rek RT 02 · RT 01 (VP)",
       "jumlah": 5000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-03",
+      "donatur": "dr. Gunawan Halim B1/5",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-05",
+      "donatur": "Boni / Bonifacius Sjailen E1/22C",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
       "is_sample": false
     },
     {
