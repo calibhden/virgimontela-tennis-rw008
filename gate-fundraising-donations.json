@@ -890,6 +890,48 @@
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 2500000,
       "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-19",
+      "donatur": "Tazri Gunarso B5/1A",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-19",
+      "donatur": "Benyamin Wijaya E1/11",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 1000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-20",
+      "donatur": "Ibu Srilanie Samdjaya E1/12",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 20000000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-20",
+      "donatur": "Erwin Gunawan B2/2",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-20",
+      "donatur": "Bu Diana (alamat belum diketahui)",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 250000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-20",
+      "donatur": "Sukendro B7/9",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 800000,
+      "is_sample": false
     }
   ]
 }
