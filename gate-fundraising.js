@@ -36,6 +36,24 @@
     return text ? escapeHtml(text) : "—";
   }
 
+  function receivingAccount(row) {
+    var account = String(row.rekening_penampungan || "").trim();
+    if (/belum dikonfirmasi/i.test(account)) return "Belum dikonfirmasi";
+    if (/Rek\s*RT\s*0?2\b/i.test(account)) return "Rek RT 02";
+    if (/Rek\s*RT\s*0?1\b/i.test(account) || /RT\s*0?1\s*\(VP\)/i.test(account)) return "Rek RT 01";
+    return account || "Belum dikonfirmasi";
+  }
+
+  function residentRT(row) {
+    return /RT\s*0?1\s*\(VP\)/i.test(String(row.rekening_penampungan || ""))
+      ? "RT 01" : "RT 02";
+  }
+
+  function donorLabel(row) {
+    var name = String(row.donatur || "").trim() || "—";
+    return name + " | " + residentRT(row);
+  }
+
   async function fetchJson(path) {
     var res = await fetch(SUPABASE_URL + path, {
       headers: { apikey: SUPABASE_KEY }
@@ -116,14 +134,14 @@
 
     var term = String(query || "").trim().toLowerCase();
     var visible = rows.filter(function (row) {
-      var acc = String(row.rekening_penampungan || "").trim();
-      if (activeAccountFilter !== "all" && acc.indexOf(activeAccountFilter) === -1) {
+      var acc = receivingAccount(row);
+      if (activeAccountFilter !== "all" && acc !== activeAccountFilter) {
         return false;
       }
       if (!term) return true;
       var haystack = [
         formatTanggal(row.tanggal),
-        row.donatur || "",
+        donorLabel(row),
         acc
       ].join(" ").toLowerCase();
       return haystack.indexOf(term) !== -1;
@@ -145,8 +163,8 @@
     tbody.innerHTML = visible.map(function (row) {
       return (
         "<tr><td>" + escapeHtml(formatTanggal(row.tanggal)) + "</td>" +
-        "<td>" + optionalText(row.donatur) + "</td>" +
-        "<td>" + optionalText(row.rekening_penampungan) + "</td>" +
+        "<td>" + optionalText(donorLabel(row)) + "</td>" +
+        "<td>" + optionalText(receivingAccount(row)) + "</td>" +
         '<td class="amount">' + escapeHtml(formatRupiah(row.jumlah)) + "</td></tr>"
       );
     }).join("");
@@ -169,7 +187,7 @@
 
     var map = Object.create(null);
     rows.forEach(function (row) {
-      var key = String(row.rekening_penampungan || "Lainnya").trim() || "Lainnya";
+      var key = receivingAccount(row);
       if (!map[key]) map[key] = { name: key, count: 0, sum: 0 };
       map[key].count += 1;
       map[key].sum += Number(row.jumlah) || 0;
