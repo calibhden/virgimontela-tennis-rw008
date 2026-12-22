@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-22",
   "rows": [
     {
       "tanggal": "2026-10-02",
@@ -931,6 +931,20 @@
       "donatur": "Sukendro B7/9",
       "rekening_penampungan": "Rek RT 02",
       "jumlah": 800000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-21",
+      "donatur": "Tommy Adipati Bega (alamat belum diketahui)",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 500000,
+      "is_sample": false
+    },
+    {
+      "tanggal": "2026-12-21",
+      "donatur": "Edi / Lenny B3/6",
+      "rekening_penampungan": "Rek RT 02",
+      "jumlah": 300000,
       "is_sample": false
     }
   ]
